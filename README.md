@@ -32,7 +32,7 @@
 ## 🎯 Enterprise-Grade Agents
 
 > Production-ready autonomous coding agents designed for enterprise environments
-
+- [**ATX Arxion**](https://atxinstitute.com/products/atx-arxion) - Self-hosted, governed AI coding agent platform that executes built-in or external agents (Claude Code, Codex, Copilot CLI, Gemini CLI, Junie) in isolated Git worktrees with code-enforced guardrails, automated scanner/test rollback, human approval gates, and tamper-evident audit logs.
 - [**Agent**](https://github.com/machinegpt/agent) - Jinx: Enterprise-grade autonomous engineering agent that converts natural language into working software with advanced generation and execution capabilities
 - [**Agent.Antonova**](https://github.com/nuvemlabs/agent.antonova) - Sophisticated Claude Code agent featuring continuous development lifecycle management for enterprise workflows
 - [**Antonova**](https://github.com/nuvemlabs/antonova) - Advanced autonomous Claude Code agent with comprehensive continuous development lifecycle integration
