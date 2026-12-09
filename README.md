@@ -78,6 +78,7 @@
 - [**Phoenix**](https://github.com/Dub1n/phoenix) - Advanced autonomous AI system generating complete software projects end-to-end with multi-agent architecture and specialized testing roles
 - [**Ourodev**](https://github.com/ShuoShenDe/OuroDev) - OuroDev: The ouroboros of programming - autonomous, next-generation developer agent that continuously self-improves and never sleeps
 - [**Neora**](https://github.com/Suborno-Deb-Bappon/neora) - Autonomous multi-agent system generating production-ready backend modules, frontend UIs, and comprehensive unit tests from software requirements
+- [**ProPR**](https://propr.dev/) - Self-hosted coding-agent orchestration that runs GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review.
 
 ## 🎨 Specialized Coding Agents
 
