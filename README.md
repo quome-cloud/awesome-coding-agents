@@ -107,6 +107,7 @@
 - [**Rexbench**](https://github.com/tinlaboratory/RExBench) - RExBench: Comprehensive benchmark evaluating whether coding agents can autonomously implement AI research extensions
 - [**Airtbench-Code**](https://github.com/dreadnode/AIRTBench-Code) - Code repository for AIRTBench: Measuring autonomous AI red teaming capabilities in language models
 - [**Next-Gen-Software-Quality-Assurance-Ai-Agents-With-Llm-Reasoning**](https://github.com/MoeinAbtahi/Next-Gen-Software-Quality-Assurance-AI-Agents-with-LLM-Reasoning) - Research project exploring autonomous AI agents powered by LLMs for enhanced software quality assurance
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
